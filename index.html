@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Omar Faruq</title>
-<meta name="claude:search" content="Personal portfolio website of Omar Faruq, a marketing researcher: bio, four research questions, education, work, skills, volunteering, hobbies and contact. Visitors scroll it like a studio website or online CV and open photos full screen. Rose and navy bands, a wall-to-wall name in fat sans and script, and giant red script lettering drifting behind each section title.">
+<meta name="claude:search" content="Personal portfolio website of Omar Faruq, a marketing researcher: bio, four research questions, education, work, skills, seminars, volunteering, hobbies and contact. Visitors scroll it like a studio website or online CV and open photos full screen. Rose and navy bands, a wall-to-wall name in fat sans and script, and giant red script lettering drifting behind each section title.">
 <meta name="description" content="Omar Faruq studies how people decide: what makes them trust a brand, buy from it, or walk away.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Instrument+Sans:wght@400;600&family=Newsreader:opsz,wght@6..72,400&family=Pinyon+Script&display=swap">
@@ -27,7 +27,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 #links{display:flex}#links a:first-child{font:400 18px/1 "Dela Gothic One",sans-serif;padding-left:var(--g)}#links a[aria-current]{background:var(--navy);color:var(--rose)}
 #menu{display:none;border:0;background:var(--rose);cursor:pointer}
 .go svg{width:22px;height:22px;margin-left:9px;padding:4px;background:var(--navy);stroke:var(--rose);fill:none;stroke-width:2}
-@media(max-width:860px){#menu{display:flex}#links{display:none;position:absolute;top:44px;left:0;flex-direction:column;width:min(280px,80vw)}#links.open{display:flex}#links a{padding-left:var(--g)}}
+@media(max-width:940px){#menu{display:flex}#links{display:none;position:absolute;top:44px;left:0;flex-direction:column;width:min(280px,80vw)}#links.open{display:flex}#links a{padding-left:var(--g)}}
 
 /* cover */
 header{padding-top:58px}
@@ -77,6 +77,9 @@ dl div{border-top:1px solid;padding-top:12px}dt{opacity:.8}dd{font:400 23px/1.15
 .off{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:stretch}.off img{aspect-ratio:1.3}.off li{border-top:1px solid;padding:16px 0 26px}.off li p{margin-top:5px}
 @media(max-width:760px){.off{grid-template-columns:minmax(0,1fr)}}
 
+.mos{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px var(--g)}.mos figure{grid-column:span 3;display:flex;flex-direction:column}.mos img{aspect-ratio:1.5}.mos figure:nth-child(1){grid-column:span 8;grid-row:span 2}.mos figure:nth-child(1) img{flex:1 1 0;aspect-ratio:auto}.mos figure:nth-child(2),.mos figure:nth-child(3){grid-column:span 4}
+@media(max-width:760px){.mos figure,.mos figure:nth-child(2),.mos figure:nth-child(3){grid-column:span 6}.mos figure:nth-child(1){grid-column:1/-1;grid-row:auto}.mos figure:nth-child(1) img{flex:none;aspect-ratio:1.5}}
+
 footer{padding-bottom:0;overflow:clip}
 .li{display:flex;justify-content:space-between;align-items:center;min-height:64px;border-block:1px solid;margin-top:clamp(40px,6vw,84px);font-size:19px;text-decoration:none}.li:hover{color:var(--red)}.li svg{width:30px;height:30px;padding:6px;background:var(--rose);stroke:var(--navy);fill:none;stroke-width:2}
 .end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px}.end a{display:flex;align-items:center;min-height:44px}
@@ -90,7 +93,7 @@ dialog img{height:100%;object-fit:contain;padding:16px}dialog div{display:flex;f
 </style></head><body id="top">
 
 <nav aria-label="Main"><button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
-<div id="links"><a href="#top" aria-label="Omar Faruq, top of page">OF</a><a href="#bio">Bio</a><a href="#research">Research</a><a href="#education">Education</a><a href="#work">Work</a><a href="#profile">Profile</a><a href="#volunteering">Volunteering</a><a href="#hobbies">Hobbies</a></div>
+<div id="links"><a href="#top" aria-label="Omar Faruq, top of page">OF</a><a href="#bio">Bio</a><a href="#research">Research</a><a href="#education">Education</a><a href="#work">Work</a><a href="#profile">Profile</a><a href="#seminars">Seminars</a><a href="#volunteering">Volunteering</a><a href="#hobbies">Hobbies</a></div>
 <a class="go" href="#contact">Get in touch<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></a></nav>
 
 <header>
@@ -140,7 +143,19 @@ dialog img{height:100%;object-fit:contain;padding:16px}dialog div{display:flex;f
 <h3>Languages</h3><ul><li>Bengali<span>Native</span></li><li>English<span>Fluent</span></li><li>Korean<span>TOPIK Level 3</span></li></ul>
 <h3>Training</h3><ul style="margin-bottom:0"><li>Digital Branding and Employability<span>Movers Programme with LinkedIn Social Impact</span></li><li>Korean Language Short Course, 60 hours<span>Institute of Modern Languages, University of Dhaka, 2024</span></li><li>Presentation Skill and Content Development<span>School of Youth Development, 2019</span></li><li>SKILLNEURS 1.0 soft skills workshop<span>Dhaka University Entrepreneurship Development Club</span></li></ul></div></div></section>
 
-<section id="volunteering" style="padding-top:clamp(40px,5vw,72px)"><div class="top"><p>Volunteering</p><h2>Bangladesh, represented</h2></div>
+<section class="dark" id="seminars"><div class="top"><p>Seminars</p><h2>2026 International Trail Sports Conference</h2></div>
+<div class="run" aria-hidden="true" data-t="From idea to start line"></div>
+<div class="mos">
+<figure><img src="itsc-question.jpg" loading="lazy" alt="Omar Faruq speaking into a microphone, wearing a conference visitor badge"><figcaption>On the microphone during a session</figcaption></figure>
+<figure><img src="itsc-hall.jpg" loading="lazy" alt="A full conference hall facing a stage with a panel discussion on screen"><figcaption>Panel discussion: How to Build a Trail Race, From Idea to Start Line</figcaption></figure>
+<figure><img src="itsc-listening.jpg" loading="lazy" alt="Omar Faruq holding a microphone among seated participants"><figcaption>Taking part from the floor</figcaption></figure>
+<figure><img src="itsc-run.jpg" loading="lazy" alt="Omar Faruq running on a path covered in autumn leaves"><figcaption>On the ground run</figcaption></figure>
+<figure><img src="itsc-arch.jpg" loading="lazy" alt="Participants lined up under an inflatable trail ground arch, greeting a runner"><figcaption>Greeting finishers at the arch</figcaption></figure>
+<figure><img src="itsc-finish.jpg" loading="lazy" alt="A runner with bib 191 high-fiving a line of people"><figcaption>High fives at the finish</figcaption></figure>
+<figure><img src="itsc-table.jpg" loading="lazy" alt="Omar Faruq laughing at a table with other participants"><figcaption>At the table with other participants</figcaption></figure>
+</div></section>
+
+<section id="volunteering" ><div class="top"><p>Volunteering</p><h2>Bangladesh, represented</h2></div>
 <div class="run" aria-hidden="true" data-t="Jakarta, Poland, home"></div>
 <div class="two"><div><h3 class="big">Jakarta</h3><p>In November and December 2020 he represented Bangladesh, alongside students from many countries, in Green Lantern 3.0, an outreach programme by AIESEC in UIN Jakarta, working on the SDGs, climate change and quality education.</p></div><div><h3 class="big">Poland</h3><p>He also represented Bangladesh with AIESEC in Poland.</p></div></div>
 <ul class="four"><li><h3>AIESEC in Dhaka South</h3><p>Team Leader, External Relations and Partnerships, 2021. Also on the organising committee of the National Leadership Conference.</p></li><li><h3>Movers Community</h3><p>Active member of this UNDP-supported youth network, joining and helping lead workshops on the SDGs and digital skills.</p></li><li><h3>BD Clean</h3><p>Volunteer in Narayanganj since December 2023.</p></li><li><h3>Anti-drug campaign</h3><p>A month at home with friends, the local councillor, elders and nearby high schools.</p></li></ul>
